@@ -1,0 +1,16 @@
+{
+  "name": "API Contract Testing Tool",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-20-bullseye",
+  "postCreateCommand": "npm ci || true",
+  "forwardPorts": [3000],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-azuretools.vscode-docker",
+        "dbaeumer.vscode-eslint",
+        "oderwat.indent-rainbow",
+        "redhat.vscode-yaml"
+      ]
+    }
+  }
+}
